@@ -1,74 +1,51 @@
-# 👋 Hello, I'm Efosa Osamwonyi!
+# Efosa Emmanuel Osamwonyi
 
-### 💻 Software Engineer  
+### Software & AI Systems Engineer — Distributed Infrastructure & LLM Serving
 <blockquote>
   <em>“Don't be too confident, whether you believe you can or you can't — YOU ARE ABSOLUTELY RIGHT.”</em>
-</blockquote>  
+</blockquote>
 <hr />
 
-Software developer with a strong focus on scalable backend systems, clean architecture, and real-world problem solving. Currently expanding into financial technology, with an interest in payments, banking infrastructure, and distributed systems.
-
-With expertise in **Go**, **Node.js**, **NestJS**, and **React**, I specialize in crafting efficient APIs and microservices alongside fluid, responsive user interfaces. I'm deeply curious and enjoy learning the inner workings of software systems — from infrastructure to UI.
+Software and systems engineer building fault-tolerant backend architectures, ML data pipelines, and production LLM serving infrastructure. Currently focused on AI infrastructure, inference latency and throughput optimization, and systems for machine learning.
 
 ---
 
-## 🚀 IAM
+## Current Focus
 
-- 📧 Reach me at **osamwonyiefosa02@gmail.com**
-- 🛠️ Currently working on building scalable backend systems with **NestJS** and **Golang**
-- 📚 Expanding my knowledge in architecture & cloud by reading _Domain-Driven Design_ by **Eric Evans**
-- 🤖 Currently diving into **machine learning**, with a focus on model training, evaluation, and real-world applications like **forecasting** and **RAG**.
-- 🤝 Open to collaborating on **fullstack apps**, **microservices**, and **API platforms**
-- ⚡ Ask me about:  
-  `Go · Node.js · Express.js · Nest.js · MongoDB · PostgreSQL · Redis · Payment Integration · GraphQL · React · TypeScript · Python for ML · AI Agents`
+- Deploying and tuning open-source LLMs (**Qwen**, **DeepSeek**) with **vLLM** on **Huawei Ascend** servers, optimizing KV-cache usage, batch scheduling, TTFT/TTOT, and Nginx load balancing.
+- Building concurrent data ingestion and dataset processing pipelines in **Go**, **PostgreSQL**, and **MinIO**.
+- Statistical modeling (MLE, least squares, AIC/BIC, survival and reliability analysis in Python) and co-authored peer-reviewed IoT work (*INJIISCOM*).
+- Contact: **osamwonyiefosa03@gmail.com**
 
 ---
 
-## 🧠 Technical Skillset
+## Technical Stack
 
-#### 🔷 Languages & Frameworks
-- Go (Golang), JavaScript (ES6+), TypeScript, Bash, Python for ML.
-- Express.js, Nest.js, Chi, React, Next.js
-
-#### 🤖 Machine Learning
-- Data preprocessing and feature engineering (pandas, NumPy, scikit-learn)
-- Model development and training (TensorFlow/Keras, PyTorch, scikit-learn)
-- Experiment tracking and reproducibility (MLflow, Weights & Biases)
-- Model evaluation and validation (cross-validation, metrics, confusion matrix, ROC/AUC)
-- Deployment and monitoring (FastAPI, Docker)
-
-
-#### 🗃️ Databases & Queues
-- PostgreSQL, MongoDB, Redis, Sqlite (Streams & Caching)
-- Event Bus patterns & Pub/Sub systems
-
-#### 🧱 Architecture & Patterns
-- RESTful API Design, GraphQL APIs
-- Microservices, Clean Architecture, Repository Pattern
-- JWT Auth, OAuth2, Secure API Gateways
-
-#### 🐳 DevOps & Tools
-- Docker, Git, GitHub Actions, Postman
-- AWS (EC2, S3, ECR), Swagger/OpenAPI, Linux CLI
-
-#### 🧪 Testing & Debugging
-- Go's `testing` package, Jest, Supertest
-- Logging, tracing, and monitoring (learning OpenTelemetry)
+- **Languages:** Python, Go, Java, TypeScript, SQL, Shell
+- **AI & Compute Infrastructure:** vLLM, Huawei Ascend Servers, Huawei Cloud, LangGraph, LangChain
+- **Distributed Systems & Infra:** Kafka, Redis Streams, Asynq, BullMQ, Kubernetes, Docker, Linux, Nginx
+- **Data, Storage & Benchmarking:** PostgreSQL, MySQL, MongoDB, Redis, MinIO, Grafana, K6
 
 ---
 
-## 🧩 Projects I've Built
-- **[Voice-Agent](https://github.com/EfosaE/voice-agent)** – AI call agent tailored to your particular business domain like technical support, audio lessons, product enquires etc built using Langchain, AssemblyAI, Cartesia amd Gemini model.
-- **[Sentinel](https://github.com/EfosaE/sentinel)** – Fintech transaction auditing agent using simulated Rulebook in tandem with basic financial operations and LLMs to parse stored trnsaction records (sqlite) 
-- **[Credora](https://github.com/EfosaE/credora-backend)** – Fintech simulation app built with the Monnify API, Go, PostgreSQL, and Redis  
-- **[Time-Series](https://github.com/EfosaE/time-series)** – Repository (code + notebook) containing a custom-built model for predicting food prices in Nigeria, along with an ETL pipeline for the foundational time-series dataset  
-- **[Anambra State Website](https://github.com/EfosaE/anambra-website-main)** – Anambra State Government website built with Next.js and Strapi (GraphQL CMS), featuring a CMS-tailored chat interface using GraphRAG (LangChain), Gemini Model, Cohere Vector Embeddings.
+## Selected Projects
+
+- **Tessera** — Distributed ML dataset processing platform (`Go`, `PostgreSQL`, `MinIO`, `Docker`) for validating, cleaning, and deduplicating JSONL datasets using lease-based `FOR UPDATE SKIP LOCKED` worker queues and immutable object storage.
+- **[Voice-Agent](https://github.com)** — Real-time, event-driven voice-to-voice AI backend (`Node.js`, `TypeScript`, `WebSockets`, `LangGraph`) with bidirectional audio streaming and deterministic STT -> agent -> TTS event flow control.
+- **NextGrades API** — Modular AI-powered exam preparation backend (`NestJS`, `TypeScript`, `LangChain`, `LangGraph`, `BullMQ`, `Redis`, `Python`) offloading generative workloads to background workers.
+- **[Anambra State Website](https://github.com)** — Conversational retrieval and NLP sentiment pipeline over public feedback data alongside geospatial incident clustering (`GraphRAG`, `GraphQL`, `MySQL`).
+
+---
+
+## Writing & Publication
+
+- Peer-reviewed co-author: *"Design and Construction of a Smart Lock System Using IoT"* (*INJIISCOM*).
+- Technical notes on worker configuration, load testing, and deploying containerized Go services.
 
 ---
 
 ## 🔗 Let's Connect
 
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Efosa_E_O)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/efosa-osamwonyi)
-[![Follow @EfosaE](https://img.shields.io/github/followers/EfosaE?label=Follow&style=social)](https://github.com/EfosaE)
-
+[![X](https://shields.io)](https://x.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Follow @EfosaE](https://shields.io)](https://github.com)
