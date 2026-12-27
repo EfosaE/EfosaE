@@ -1,51 +1,93 @@
-# Efosa Emmanuel Osamwonyi
+# 👋 Hello, I'm Efosa Emmanuel Osamwonyi
 
-### Software & AI Systems Engineer — Distributed Infrastructure & LLM Serving
-<blockquote>
-  <em>“Don't be too confident, whether you believe you can or you can't — YOU ARE ABSOLUTELY RIGHT.”</em>
-</blockquote>
-<hr />
+### Software & AI Systems Engineer | Distributed Infrastructure & LLM Serving
 
-Software and systems engineer building fault-tolerant backend architectures, ML data pipelines, and production LLM serving infrastructure. Currently focused on AI infrastructure, inference latency and throughput optimization, and systems for machine learning.
+> *"Don't be too confident, whether you believe you can or you can't — YOU ARE ABSOLUTELY RIGHT."*
+
+Software and systems engineer building scalable backend architectures, distributed data pipelines, and AI infrastructure. Interested in the engineering challenges behind reliable distributed systems, machine learning infrastructure, and high-performance LLM serving.
 
 ---
 
-## Current Focus
+## 🚀 Currently Exploring
 
-- Deploying and tuning open-source LLMs (**Qwen**, **DeepSeek**) with **vLLM** on **Huawei Ascend** servers, optimizing KV-cache usage, batch scheduling, TTFT/TTOT, and Nginx load balancing.
-- Building concurrent data ingestion and dataset processing pipelines in **Go**, **PostgreSQL**, and **MinIO**.
-- Statistical modeling (MLE, least squares, AIC/BIC, survival and reliability analysis in Python) and co-authored peer-reviewed IoT work (*INJIISCOM*).
-- Contact: **osamwonyiefosa03@gmail.com**
-
----
-
-## Technical Stack
-
-- **Languages:** Python, Go, Java, TypeScript, SQL, Shell
-- **AI & Compute Infrastructure:** vLLM, Huawei Ascend Servers, Huawei Cloud, LangGraph, LangChain
-- **Distributed Systems & Infra:** Kafka, Redis Streams, Asynq, BullMQ, Kubernetes, Docker, Linux, Nginx
-- **Data, Storage & Benchmarking:** PostgreSQL, MySQL, MongoDB, Redis, MinIO, Grafana, K6
+- **LLM Infrastructure:** Deploying and optimizing open-source models using vLLM on Huawei Ascend infrastructure, exploring inference latency, throughput, batching, and KV-cache management.
+- **Distributed Systems:** Building concurrent data processing pipelines and worker-based architectures using Go, PostgreSQL, and MinIO.
+- **Systems Performance:** Exploring workload benchmarking, concurrency, orchestration, and performance optimization across distributed services.
 
 ---
 
-## Selected Projects
+## 🛠️ Technical Stack
 
-- **Tessera** — Distributed ML dataset processing platform (`Go`, `PostgreSQL`, `MinIO`, `Docker`) for validating, cleaning, and deduplicating JSONL datasets using lease-based `FOR UPDATE SKIP LOCKED` worker queues and immutable object storage.
-- **[Voice-Agent](https://github.com)** — Real-time, event-driven voice-to-voice AI backend (`Node.js`, `TypeScript`, `WebSockets`, `LangGraph`) with bidirectional audio streaming and deterministic STT -> agent -> TTS event flow control.
-- **NextGrades API** — Modular AI-powered exam preparation backend (`NestJS`, `TypeScript`, `LangChain`, `LangGraph`, `BullMQ`, `Redis`, `Python`) offloading generative workloads to background workers.
-- **[Anambra State Website](https://github.com)** — Conversational retrieval and NLP sentiment pipeline over public feedback data alongside geospatial incident clustering (`GraphRAG`, `GraphQL`, `MySQL`).
+| Area | Technologies |
+|---|---|
+| Languages | Go, Python, Java, TypeScript, SQL, Shell |
+| Backend | Node.js, NestJS, Express.js, Chi, FastAPI |
+| AI & ML | vLLM, PyTorch, TensorFlow, LangChain, LangGraph |
+| Distributed Systems | Kafka, Redis Streams, Asynq, BullMQ |
+| Infrastructure | Docker, Kubernetes, Linux, Nginx, Huawei Cloud |
+| Data & Observability | PostgreSQL, MySQL, MongoDB, MinIO, Prometheus, Grafana, k6 |
 
 ---
 
-## Writing & Publication
+## 🧩 Selected Projects
 
-- Peer-reviewed co-author: *"Design and Construction of a Smart Lock System Using IoT"* (*INJIISCOM*).
-- Technical notes on worker configuration, load testing, and deploying containerized Go services.
+### [Tessera](https://github.com/EfosaE/tessera-pipeline)
+**Distributed ML Dataset Processing Platform**
+
+A Go-based distributed processing platform for validating, cleaning, and deduplicating JSONL datasets.
+
+- Concurrent workers with lease-based job coordination.
+- PostgreSQL locking using `FOR UPDATE SKIP LOCKED`.
+- Immutable dataset artifact storage using MinIO.
+
+`Go` · `PostgreSQL` · `MinIO` · `Docker`
+
+### [Voice-Agent](https://github.com/EfosaE/voice-agent)
+**Real-Time Voice-to-Voice AI Backend**
+
+An event-driven voice AI backend supporting business-specific conversational applications.
+
+- Bidirectional audio streaming with WebSockets.
+- Integrated speech-to-text, agent orchestration, and text-to-speech.
+- Structured STT → Agent → TTS event flow.
+
+`Node.js` · `TypeScript` · `WebSockets` · `LangGraph` · `LangChain`
+
+### [Credora](https://github.com/EfosaE/credora-backend)
+**Fintech & Payment Infrastructure Simulation**
+
+A fintech backend simulating payment workflows and virtual account integration through Monnify.
+
+- Transaction processing and payment integration.
+- PostgreSQL-backed idempotency management.
+- Redis event processing and background workers.
+
+`Go` · `PostgreSQL` · `Redis` · `Monnify`
+
+### [Anambra State Website](https://github.com/EfosaE/anambra-website-main)
+**Government Web Platform & Conversational AI**
+
+A government web platform featuring conversational retrieval and AI-powered information access.
+
+- GraphRAG-based conversational interface.
+- GraphQL CMS integration.
+- NLP-powered public feedback processing.
+
+`Next.js` · `Strapi` · `GraphQL` · `LangChain` · `Gemini`
+
+---
+
+## 📚 Research & Education
+
+- **Research:** Co-author of *Design and Construction of a Smart Lock System Using IoT*, published in INJIISCOM.
+- **Education:** B.Eng. Electrical Engineering, University of Benin, Nigeria.
 
 ---
 
 ## 🔗 Let's Connect
 
-[![X](https://shields.io)](https://x.com)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Follow @EfosaE](https://shields.io)](https://github.com)
+📧 **Email:** osamwonyiefosa03@gmail.com
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EfosaE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/efosa-osamwonyi)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Efosa_E_O)
